@@ -23,9 +23,10 @@
 .menu{
     background-color: #e75f29;
     text-align: center;
+    padding: 10px;
 }
 .menu >a{
-    margin-top: 10px;
+    margin-top: 20px;
     padding: 20px;
     font-size: 20px;
     color: white;
@@ -62,13 +63,39 @@
     margin: 5px;
 }
 .content{
-    background-color: brown;
+    background-color: white;
     width: 75%;
     float: right;   
 }
 .baiviet{
-
+    padding: 10px;
 }
 .hoccoban{
-
+    padding: 5px;
+    margin: 10px;
+    border: 2px solid #ccc;
+}
+#hot{
+    color: white;
+    float: right;
+    padding: 10px;
+    width: 30px;
+    background-color: red;
+}
+#Xemthem{
+    color: white;
+    padding: 10px;
+    width: 70px;
+    background-color: blue;
+    margin-top: 20px;
+}
+#Xemthem:hover{
+    color: #00FF00;
+    font-size:1.2em
+    text-decoration: blink
+}
+#hot:hover{
+    color: #00FF00;
+    font-size:1.2em
+    text-decoration: blink
 }
